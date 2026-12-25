@@ -1,0 +1,25 @@
+# General settings of the site. Lines starting with # are comments.
+title: Filippo Papallo
+description: Mathematician in Genoa, working on algebraic geometry and learning data science.
+lang: en
+
+# Your contact details, used at the bottom of every page.
+# To hide one, delete its line.
+email: filippo.papallo@gmail.com
+linkedin: https://www.linkedin.com/in/filippo-papallo-951019141/
+instagram: https://www.instagram.com/_swi.pap_/
+
+# The menu at the top of every page.
+menu:
+  - name: home
+    link: /
+  - name: academic
+    link: /academic/
+  - name: photography
+    link: https://www.instagram.com/_swi.pap_/
+
+# Technical settings: you can ignore these.
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md

@@ -1,0 +1,5 @@
+<ul>
+  {% for talk in site.data.talks %}
+  <li><em>{{ talk.title }}</em><br>{{ talk.event }}, {{ talk.place }}, {{ talk.year }}</li>
+  {% endfor %}
+</ul>

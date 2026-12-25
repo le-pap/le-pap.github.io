@@ -1,0 +1,9 @@
+<ul class="papers">
+  {% for paper in site.data.publications %}
+  <li>
+    <strong>{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</strong>
+    {% if paper.with %}<span>with {{ paper.with }}</span>{% endif %}
+    <span class="note">{{ paper.status }}</span>
+  </li>
+  {% endfor %}
+</ul>
