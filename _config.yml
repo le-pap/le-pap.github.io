@@ -5,9 +5,9 @@ lang: en
 
 # Your contact details, used at the bottom of every page.
 # To hide one, delete its line.
-email: filippo.papallo@gmail.com
+email: filippo (dot) papallo (at) gmail (dot) com
 linkedin: https://www.linkedin.com/in/filippo-papallo-951019141/
-instagram: https://www.instagram.com/_swi.pap_/
+# instagram: https://www.instagram.com/le.pap/ 
 
 # The menu at the top of every page.
 menu:
@@ -15,8 +15,8 @@ menu:
     link: /
   - name: academic
     link: /academic/
-  - name: photography
-    link: https://www.instagram.com/_swi.pap_/
+ # - name: photography
+ #   link: /photography
 
 # Technical settings: you can ignore these.
 plugins:
