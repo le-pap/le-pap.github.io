@@ -23,4 +23,4 @@ menu:
 plugins:
   - jekyll-seo-tag
 exclude:
-  - README.mD
+  - README.md
