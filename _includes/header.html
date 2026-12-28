@@ -1,5 +1,5 @@
 <header>
-  <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <a class="name" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title }}</a>
   <nav aria-label="Main menu">
     {% for item in site.menu %}
     {% if item.link contains '://' %}
