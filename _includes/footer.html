@@ -1,8 +1,9 @@
 {% unless page.url == '/' %}
 <footer>
-  {% if site.email %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
+  {% if site.email %}{% if site.email contains '@' %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% else %}<span>{{ site.email }}</span>{% endif %}{% endif %}
   {% if site.linkedin %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
   {% if site.orcid %}<a href="https://orcid.org/{{ site.orcid }}">ORCID</a>{% endif %}
    <!-- {% if site.instagram %}<a href="{{ site.instagram }}">Instagram</a>{% endif %} -->
 </footer>
 {% endunless %}
+
