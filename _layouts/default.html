@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
+  {% if page.notes %}<div class="notes notes-left" aria-hidden="true"></div><div class="notes notes-right" aria-hidden="true"></div>{% endif %}
   {% include header.html %}
   <main>
     {{ content }}
