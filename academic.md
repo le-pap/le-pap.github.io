@@ -34,15 +34,16 @@ Studying the shape of the moduli space tells you how those objects behave as a f
 
 ## Teaching
 
-- *Calculus, Geometry and Linear Algebra*, exercise sessions for STEM and Engineering
-  students, University of Genoa (2024–2026)
-- *Differential Geometry*, teaching assistant, University of Pisa (2022–2023)
+- *Calculus, Geometry and Linear Algebra* (2024-2026) <br>
+  Exercise sessions for STEM and Engineering students, University of Genoa.
+- *Differential Geometry*  (2022–2023) <br>
+  Teaching assistant, University of Pisa.
 
 ## Education
 
 - **PhD in Mathematics**, University of Genoa (2023–2027, expected)
-- **MSc in Mathematics**, University of Pisa (2020–2023).
-  Thesis: *Braid group actions on derived categories*, 110/110 cum laude.
+- **MSc in Mathematics**, University of Pisa (2020–2023). <br>
+  Thesis: *Braid group actions on derived categories*, 110/110 cum laude. <br>
   Erasmus exchange at the University of Bonn (2021–2022).
-- **BSc in Mathematics**, University of Genoa (2017–2020).
+- **BSc in Mathematics**, University of Genoa (2017–2020). <br>
   Thesis: *The Brouwer fixed point theorem*, 110/110 cum laude.
