@@ -1,5 +1,5 @@
 <ul class="contacts">
-  {% if site.email %}<li>{% include icons/email.svg %}<a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
+  {% if site.email %}<li>{% include icons/email.svg %}{% if site.email contains '@' %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% else %}<span>{{ site.email }}</span>{% endif %}</li>{% endif %}
   {% if site.linkedin %}<li>{% include icons/linkedin.svg %}<a href="{{ site.linkedin }}">{{ site.title }}</a></li>{% endif %}
   {% if site.orcid %}<li>{% include icons/orcid.svg %}<a href="https://orcid.org/{{ site.orcid }}">{{ site.orcid }}</a></li>{% endif %}
 </ul>
