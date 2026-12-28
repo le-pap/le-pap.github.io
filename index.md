@@ -2,9 +2,8 @@
 layout: home
 title: Home
 permalink: /
+portrait: /assets/img/portrait.jpg
 ---
-
-![Portrait of Filippo Papallo](assets/img/portrait.jpg){: .portrait}
 
 Hi, I'm **Filippo Papallo**, a PhD student in Mathematics at the [University of Genoa](https://dima.unige.it/phd), Italy.
 
