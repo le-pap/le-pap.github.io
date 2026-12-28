@@ -2,9 +2,13 @@
    Change the values in this first block to change colours and sizes everywhere. */
 :root {
   --background: #fffaf5;
-  --text: #545676;                /* blue, from the portrait's background */
-  --links: #9b9fcc;               /* FORMER: #1f4a8f */
-  --highlight: #fbecf2;            /* pink, from the jumper     FORMER:  #f4b6bd */
+  --text: #2f528a;
+  --links: #8297b9;       /* blue, from the portrait's background */
+  --highlight: #8297b9;   /* FORMER:  #f4b6bd       pink, from the jumper */
+  --menu-box: #8297b9;       /* box around the current page in the menu */
+  --menu-box-text: #fffaf5;  /* text inside that box */
+  --notes-strong: 0.25;      /* handwritten notes: 0 is invisible, 1 is black */
+  --notes-faint: 0.12;
   --page-width: 720px;
   --text-size: 18px;
 }
@@ -42,18 +46,44 @@ li { margin-bottom: .6em; }
 /* Name and menu at the top */
 header {
   position: sticky; top: 0;
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 28px;
-  padding: 18px 0 14px;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px;
+  padding: 14px 0;
+  margin: 0 -9px;   /* lines up your name with the text below */
   background: var(--background);
   font-size: 17px;
 }
-header a { color: var(--text); text-decoration: none; padding: 4px 0; }
+header a {
+  color: var(--text); text-decoration: none; line-height: 1.2;
+  /* the space beside the word equals the space between its letters and the bottom of the box */
+  padding: 5px calc(5px + 0.25em);
+}
+header a:hover { background: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+header a[aria-current] { background: var(--menu-box); color: var(--menu-box-text); text-decoration: none; }
 header .name { font-weight: 800; }
-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
-nav a[aria-current] { box-shadow: inset 0 -3px var(--highlight); }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
 
-/* Portrait on the home page */
-.portrait { float: left; width: 210px; height: 210px; margin: 6px 28px 14px 0; border-radius: 50%; }
+/* Front page: portrait on the left, text on the right */
+.home { display: grid; grid-template-columns: 210px 1fr; gap: 32px; margin-top: 40px; }
+.portrait { width: 100%; border-radius: 50%; }
+.contacts { list-style: none; padding: 0; }
+.contacts li { display: flex; align-items: center; gap: 12px; }
+.contacts a { min-width: 0; }
+.icon { width: 24px; height: 24px; flex: none; color: var(--links); }
+
+/* Academic page: cartoon beside the text, notes at the sides */
+.cartoon { float: right; width: 320px; margin: 4px 0 16px 28px; }
+.notes { display: none; }
+@media (min-width: 960px) {
+  .notes { display: block; position: fixed; top: 0; bottom: 0; width: calc((100% - var(--page-width)) / 2); overflow: hidden; pointer-events: none; }
+  .notes-left { left: 0; }
+  .notes-right { right: 0; }
+  .notes::before, .notes::after { content: ""; position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .notes::before { opacity: var(--notes-strong); }
+  .notes::after { opacity: var(--notes-faint); }
+  .notes-left::before, .notes-right::after { background-image: url("../img/notes-1.svg"); }
+  .notes-left::after, .notes-right::before { background-image: url("../img/notes-2.svg"); }
+}
+@media print { .notes { display: none; } }
 
 /* List of papers */
 .papers { list-style: none; padding: 0; }
@@ -67,5 +97,8 @@ footer { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 64px; paddin
 /* Phones */
 @media (max-width: 600px) {
   :root { --text-size: 18px; }
-  .portrait { float: none; display: block; width: 170px; height: 170px; margin: 0 0 20px; }
+  .home { grid-template-columns: 1fr; gap: 24px; margin-top: 24px; }
+  .portrait { width: 170px; }
+  .cartoon { float: none; display: block; width: 100%; margin: 0 0 8px; }
 }
+
