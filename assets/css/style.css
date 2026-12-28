@@ -2,10 +2,10 @@
    Change the values in this first block to change colours and sizes everywhere. */
 :root {
   --background: #fffaf5;
-  --text: #2f528a;
-  --links: #8297b9;       /* blue, from the portrait's background */
-  --highlight: #8297b9;   /* FORMER:  #f4b6bd       pink, from the jumper */
-  --menu-box: #8297b9;       /* box around the current page in the menu */
+  --text: #2f528a;         /* blue, from the portrait's background */
+  --links: #a188b9;       
+  --highlight: #f5f5ff;   /* FORMER:  #f4b6bd       pink, from the jumper */
+  --menu-box: #2f528a;       /* box around the current page in the menu */
   --menu-box-text: #fffaf5;  /* text inside that box */
   --notes-strong: 0.25;      /* handwritten notes: 0 is invisible, 1 is black */
   --notes-faint: 0.12;
