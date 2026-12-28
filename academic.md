@@ -10,7 +10,7 @@ My area of research is known as **algebraic geometry**,
 that branch of mathematics which exploits intuitions from shapes to understand the structure behind polynomial equations,
 and conversely it builds on the rigour of algebra to deduce the local picture and the properties of spaces.
 I worked on moduli spaces of sheaves on surfaces with trivial
-canonical class, under the supervision of Prof. [A. Perego], at the [University of Genoa](https://dima.unige.it/phd/board).
+canonical class, under the supervision of Prof. [A. Perego](https://dima.unige.it/arvid.perego@unige.it), at the [University of Genoa](https://dima.unige.it/phd/board).
 
 Classically, by *moduli problem* is meant the problem of determining
 how many parameters are needed to describe a fixed mathematical structure:
