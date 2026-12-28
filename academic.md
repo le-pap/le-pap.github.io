@@ -2,9 +2,12 @@
 layout: default
 title: Academic
 permalink: /academic/
+notes: true   # shows the handwritten notes at the sides of the page
 ---
 
 # Research
+
+![Cartoon of Filippo lying face down on the floor](assets/img/cartoon.svg){: .cartoon}
 
 My area of research is known as **algebraic geometry**,
 that branch of mathematics which exploits intuitions from shapes to understand the structure behind polynomial equations,
