@@ -1,5 +1,5 @@
 <ul>
   {% for talk in site.data.talks %}
-  <li><em>{{ talk.title }}</em><br>{{ talk.event }}, {{ talk.place }}, {{ talk.year }}</li>
+  <li><em>{% if talk.file %}<a href="{{ '/files/' | append: talk.file | relative_url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}</em><br>{{ talk.event }}, {{ talk.place }}, {{ talk.year }}</li>
   {% endfor %}
 </ul>
