@@ -2,7 +2,7 @@
   {% for paper in site.data.publications %}
   <li>
     <strong>{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</strong>
-    {% if paper.with %}<span>with {{ paper.with }}</span>{% endif %}
+    {% if paper.with %}<span>with {% for person in paper.with %}{% assign website = site.data.people[person] %}{% if forloop.first %}{% elsif forloop.last %} and {% else %}, {% endif %}{% if website %}<a href="{{ website }}">{{ person }}</a>{% else %}{{ person }}{% endif %}{% endfor %}</span>{% endif %}
     <span class="note">{{ paper.status }}</span>
   </li>
   {% endfor %}
