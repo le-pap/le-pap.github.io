@@ -4,7 +4,7 @@
   --background: #fff3e5;
   --text: #545676;                /* blue, from the portrait's background */
   --links: #9b9fcc;               /* FORMER: #1f4a8f */
-  --highlight: #f7d9e5            /* pink, from the jumper     FORMER:  #f4b6bd */
+  --highlight: #f7d9e5;            /* pink, from the jumper     FORMER:  #f4b6bd */
   --page-width: 720px;
   --text-size: 18px;
 }
